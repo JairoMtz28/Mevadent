@@ -1,0 +1,23 @@
+.tabla {
+  width: calc(100% - 270px);
+  border-collapse: collapse;
+  margin-left: 280px;
+  text-align: left;
+  font-family: sans-serif;
+}
+
+.tabla th, .tabla td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  border-left: 3px solid #ddd;
+  border-right: 3px solid #ddd;
+}
+
+.tabla th {
+  background-color: #5ba09d;
+  color: white;
+}
+
+.tabla tr:hover {
+  background-color: #f2f2f2;
+}

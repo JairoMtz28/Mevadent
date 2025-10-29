@@ -1,0 +1,114 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #467a78;
+  padding: 10px 20px;
+  position: relative;
+}
+
+/* Logo grande (visible en escritorio y móvil) */
+.App-logo {
+  height: 50px;
+}
+
+.App-logo-small {
+  height: 5vmin;
+  pointer-events: none;
+}
+
+/* Logo pequeño alternativo (solo móvil si quieres centrarlo) */
+.App-logo-small-phone {
+  display: none;
+  height: 45px;
+}
+
+/* Enlaces de navegación */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+  font-weight: 350;
+}
+
+.nav-links li a:hover {
+  color: #5ba09d;
+}
+
+.nav-links li a.active {
+  color: #71c6c3;
+}
+
+/* Ícono del menú (hamburguesa) */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* ===== MODO RESPONSIVO ===== */
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .App-logo {
+    display: block;
+    height: 45px;
+  }
+
+  .App-logo-small {
+    display: none;
+  }
+
+  /* Logo pequeño centrado */
+  .App-logo-small-phone {
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 45px;
+    border-radius: 100%;
+  }
+
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 20px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 46px;
+    right: 0;
+    background-color: #467a78;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 0;
+    display: none;
+    z-index: 10;
+    font-size: large;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    width: 90%; 
+    text-align: center;
+    padding-bottom: 25px;
+    }
+
+}
